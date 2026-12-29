@@ -54,7 +54,7 @@
                 </div>
             </section>
   
-
+<section id="tujuan">
     <article class="card">
         <h3> Tujuan Kegiatan </h3>
         <p>
@@ -94,7 +94,29 @@
   <button id="checkSeatBtn" type="button">Cek Sisa Kursi</button>
 </main>
 
-  <footer id="kontak">
+
+<section id="registration" class="registration-card" aria-labelledby="registrationTitle"> 
+  <h2 id="registrationTitle">Cek Ketersediaan Kursi</h2> 
+ 
+  <form id="seatForm" novalidate> 
+    <label for="seatRequest">Jumlah kursi yang dibutuhkan</label> 
+    <input 
+      id="seatRequest" 
+      name="seatRequest" 
+      type="number" 
+      min="1" 
+      step="1" 
+      required 
+    > 
+    <button type="submit">Cek Kursi</button> 
+  </form> 
+ 
+  <p id="seatMessage" class="status neutral" aria-live="polite"> 
+    Masukkan jumlah kursi lalu tekan Cek Kursi. 
+  </p> 
+</section> 
+
+ <footer id="kontak">
         <p>Politeknik Gajah Tunggal · Teknologi informasi</p>
         <p>Project Aplikasi Web Semester 1</p>
     </footer>
